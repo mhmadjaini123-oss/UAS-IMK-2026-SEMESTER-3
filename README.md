@@ -2,6 +2,7 @@
 Ini adalah projek UAS IMK
 
 Ini adalah link Youtube untuk video presentasinya
+
 https://youtu.be/vT-JIVHeGPo
 
 Ini adalah link GDrive yang berisikan zip program dan zip docs (berisi screenshot pengerjaan, prd.md, dll)
