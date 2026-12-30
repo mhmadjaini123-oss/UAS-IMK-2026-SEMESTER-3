@@ -6,3 +6,6 @@ https://youtu.be/vT-JIVHeGPo
 
 Ini adalah link GDrive yang berisikan zip program Portal Fakultas Kedokteran
 https://drive.google.com/drive/folders/1pOinXLnWwN_PmZlvZ_1JjNL1DfBRuv2O?usp=drive_link
+
+Ini adalah tautan online akses WEB-nya
+https://fk-rongawi-jaya.vercel.app/
